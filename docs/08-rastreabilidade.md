@@ -14,7 +14,7 @@
 | ENT-001, BRS-001, DEC-007 | RF-008 | RN-005 | UC-007 | UI-007 (RI-019) | [a preencher] | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-007 | RF-009 | RN-005, RN-006 | UC-008 | UI-008 (RI-020) | [a preencher] | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-007 | RF-010 | RN-005, RN-007 | UC-008 | UI-008 (RI-020) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-003 | RF-011 | RN-003, RN-006, RN-008 | UC-009, UC-008 | UI-012 (RI-024) | [a preencher] | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-003 | RF-011 | RN-001, RN-003, RN-006, RN-008 | UC-009, UC-008 | UI-012 (RI-024) | [a preencher] | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-006 | RF-012 | RN-003, RN-004, RN-007 | UC-010, UC-008 | UI-013 (RI-025) | [a preencher] | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-001 | RF-013 | RN-007 | UC-011 | UI-010 (RI-022) | [a preencher] | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-005 | RF-014 | RN-002 | UC-012 | UI-011 (RI-023) | [a preencher] | Consistente (aguardando validação) |
@@ -29,23 +29,23 @@
 
 ## Rastreabilidade por Caso de Uso (`UC` → `RF`, `RNF`, `RN`)
 - **UC-001 (Cadastrar e acompanhar proposta de evento):** `RF-004`, `RF-015` | `RNF-001`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-001`, `RN-002`, `RN-007`, `RN-008`
-- **UC-002 (Validar proposta de evento):** `RF-005` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-001`, `RN-003`, `RN-007`
+- **UC-002 (Validar proposta de evento):** `RF-005` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-001`, `RN-003`, `RN-006`, `RN-007`, `RN-008`
 - **UC-003 (Consultar e filtrar eventos):** `RF-001`, `RF-002` | `RNF-001`, `RNF-003`, `RNF-004`, `RNF-006` | `RN-001`, `RN-007`
-- **UC-004 (Visualizar detalhes do evento):** `RF-003` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-001`, `RN-004`, `RN-007`
-- **UC-005 (Demonstrar interesse):** `RF-006` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-004`, `RN-007`
+- **UC-004 (Visualizar detalhes do evento):** `RF-003` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-004`, `RNF-006`, `RNF-007` | `RN-001`, `RN-003`, `RN-004`, `RN-007`
+- **UC-005 (Demonstrar interesse):** `RF-006` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-004`, `RN-005`, `RN-007`
 - **UC-006 (Acessar inscrição externa):** `RF-007` | `RNF-001`, `RNF-006`, `RNF-007` | Nenhuma regra específica
 - **UC-007 (Gerenciar preferências de notificação):** `RF-008` | `RNF-001`, `RNF-003`, `RNF-006` | `RN-005`
-- **UC-008 (Enviar notificações):** `RF-009`, `RF-010` (participa também de `RF-005`, `RF-011`, `RF-012`) | `RNF-005`, `RNF-006` | `RN-005`, `RN-006`
-- **UC-009 (Editar evento):** `RF-011` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-003`, `RN-006`, `RN-007`, `RN-008`
-- **UC-010 (Cancelar evento):** `RF-012` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-003`, `RN-004`, `RN-007`
-- **UC-011 (Consultar eventos encerrados):** `RF-002`, `RF-013` | `RNF-001`, `RNF-003`, `RNF-004`, `RNF-006` | `RN-007`
+- **UC-008 (Enviar notificações):** `RF-009`, `RF-010` (participa também de `RF-005`, `RF-011`, `RF-012`) | `RNF-005`, `RNF-006` | `RN-004`, `RN-005`, `RN-006`, `RN-007`
+- **UC-009 (Editar evento):** `RF-011` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-001`, `RN-003`, `RN-005`, `RN-006`, `RN-007`, `RN-008`
+- **UC-010 (Cancelar evento):** `RF-012` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-003`, `RN-004`, `RN-005`, `RN-007`, `RN-008`
+- **UC-011 (Consultar eventos encerrados):** `RF-002`, `RF-013` | `RNF-001`, `RNF-003`, `RNF-004`, `RNF-006` | `RN-004`, `RN-007`
 - **UC-012 (Gerenciar grupos e gestores):** `RF-014` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-002`
 
 ## Inspeção de consistência
 - [x] Todo requisito tem origem ou justificativa documentada
 - [x] Todo RF importante está coberto por caso de uso ou justificativa
 - [x] Protótipos/interfaces (`RI-001` a `RI-025`) não introduzem funções sem requisito ou decisão
-- [ ] Regras de negócio aparecem nos fluxos relevantes (pendente detalhar fluxos em `docs/casos-de-uso/`)
+- [x] Regras de negócio aparecem nos fluxos relevantes (`UC-001` a `UC-012` detalhados em `docs/casos-de-uso/`)
 - [x] Alterações aprovadas (`DEC-001` a `DEC-008`) foram propagadas aos artefatos afetados
 - [x] Relações foram conferidas; não apenas copiadas automaticamente
 
