@@ -4,28 +4,28 @@
 
 | Necessidade / origem | Requisito | Regra | Caso de uso | Protótipo / Interface | Validação | Situação |
 |---|---|---|---|---|---|---|
-| ENT-001, BRS-001, DEC-001, DEC-004 | RF-001 | RN-001, RN-007 | UC-003 | UI-001 (RI-009) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-001 | RF-002 | RN-001, RN-007 | UC-003, UC-011 | UI-002 (RI-010) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-001, DEC-006 | RF-003 | RN-001, RN-004, RN-007 | UC-004 | UI-003 (RI-011) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-005 | RF-004 | RN-001, RN-002, RN-008 | UC-001 | UI-004 (RI-014, RI-015) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-002 | RF-005 | RN-001, RN-003, RN-007 | UC-002, UC-008 | UI-006 (RI-017, RI-018) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-006 | RF-006 | RN-004, RN-007 | UC-005 | UI-003 (RI-012), UI-006 (RI-017) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-001, DEC-008 | RF-007 | — | UC-006 | UI-003 (RI-013) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-007 | RF-008 | RN-005 | UC-007 | UI-007 (RI-019) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-007 | RF-009 | RN-005, RN-006 | UC-008 | UI-008 (RI-020) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-007 | RF-010 | RN-005, RN-007 | UC-008 | UI-008 (RI-020) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-003 | RF-011 | RN-003, RN-006, RN-008 | UC-009, UC-008 | UI-012 (RI-024) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-006 | RF-012 | RN-003, RN-004, RN-007 | UC-010, UC-008 | UI-013 (RI-025) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-001 | RF-013 | RN-007 | UC-011 | UI-010 (RI-022) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-005 | RF-014 | RN-002 | UC-012 | UI-011 (RI-023) | [a preencher] | Consistente (aguardando validação) |
-| BRS-001, RI-016, DEC-002, DEC-007 | RF-015 | RN-001, RN-007, RN-008 | UC-001 | UI-005 (RI-016) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-001 | RNF-001 | — | UC-001 a UC-007, UC-009 a UC-012 | RI-004 | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-005, DEC-008 | RNF-002 | RN-003, RN-004 | UC-002, UC-004, UC-005, UC-009, UC-010, UC-012 | UI-006, UI-011, UI-013 | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-008 | RNF-003 | RN-007 | UC-001 a UC-007, UC-009 a UC-012 | RI-001 a RI-008, UI-009 (RI-021) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-008 | RNF-004 | — | UC-003, UC-004, UC-011 | UI-001, UI-002, UI-010 | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001 | RNF-005 | RN-005 | UC-008 | UI-008 (RI-020) | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001 | RNF-006 | — | Todos (UC-001 a UC-012) | RI-001, RI-002 | [a preencher] | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-008 | RNF-007 | — | UC-001, UC-004, UC-006, UC-009 | UI-003 (RI-013), UI-004 (RI-015) | [a preencher] | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-001, DEC-004 | RF-001 | RN-001, RN-007 | UC-003 | UI-001 (RI-009) | Prototipagem, Análise de Protocolo (Think Aloud) e Teste Funcional da Vitrine (Lista/Calendário) | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-001 | RF-002 | RN-001, RN-007 | UC-003, UC-011 | UI-002 (RI-010) | Card Sorting (taxonomia/filtros), Prototipagem e Teste de Busca/Filtros | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-001, DEC-006 | RF-003 | RN-001, RN-004, RN-007 | UC-004 | UI-003 (RI-011) | Prototipagem e Análise de Protocolo (Think Aloud) | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-005 | RF-004 | RN-001, RN-002, RN-008 | UC-001 | UI-004 (RI-014, RI-015) | Workshop de Requisitos, Prototipagem e Teste de Validação de Formulário/Limite | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-002 | RF-005 | RN-001, RN-003, RN-007 | UC-002, UC-008 | UI-006 (RI-017, RI-018) | Workshop de Requisitos, Sessão JAD e Simulação com Gestores no Protótipo | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-006 | RF-006 | RN-004, RN-007 | UC-005 | UI-003 (RI-012), UI-006 (RI-017) |Questionário com Discentes, Prototipagem e Teste de Privacidade/Contagem | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-001, DEC-008 | RF-007 | — | UC-006 | UI-003 (RI-013) | Prototipagem e Teste de Redirecionamento Externo | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-007 | RF-008 | RN-005 | UC-007 | UI-007 (RI-019) | Questionário com Discentes, Prototipagem e Revisão de Conformidade LGPD | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-007 | RF-009 | RN-005, RN-006 | UC-008 | UI-008 (RI-020) | Teste de Integração de E-mail e Validação de Fluxo Opt-In | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-007 | RF-010 | RN-005, RN-007 | UC-008 | UI-008 (RI-020) | Teste de Disparo Agendado (24h) e Validação de Conteúdo de E-mail | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-003 | RF-011 | RN-003, RN-006, RN-008 | UC-009, UC-008 | UI-012 (RI-024) | Workshop de Requisitos, Sessão JAD e Teste de Fluxo de Revalidação | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-006 | RF-012 | RN-003, RN-004, RN-007 | UC-010, UC-008 | UI-013 (RI-025) | Sessão JAD, Prototipagem e Teste de Cancelamento/Notificação | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-001 | RF-013 | RN-007 | UC-011 | UI-010 (RI-022) |Prototipagem e Teste de Transição Automática de Status (Encerrado) | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-005 | RF-014 | RN-002 | UC-012 | UI-011 (RI-023) | Sessão JAD com Mantenedores/Coordenação e Teste Administrativo de Vínculos | Consistente (aguardando validação) |
+| BRS-001, RI-016, DEC-002, DEC-007 | RF-015 | RN-001, RN-007, RN-008 | UC-001 | UI-005 (RI-016) | Prototipagem e Análise de Protocolo (Think Aloud) | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-001 | RNF-001 | — | UC-001 a UC-007, UC-009 a UC-012 | RI-004 | Revisão Técnica com Mantenedores do Aquário e Teste de Sessão Institucional | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-005, DEC-008 | RNF-002 | RN-003, RN-004 | UC-002, UC-004, UC-005, UC-009, UC-010, UC-012 | UI-006, UI-011, UI-013 | Sessão JAD e Testes de Controle de Acesso por Papel (RBAC) e Auditoria | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-008 | RNF-003 | RN-007 | UC-001 a UC-007, UC-009 a UC-012 | RI-001 a RI-008, UI-009 (RI-021) | Inspeção de Design System (Aquário UFPB) e Testes de Responsividade/Acessibilidade | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-008 | RNF-004 | — | UC-003, UC-004, UC-011 | UI-001, UI-002, UI-010 | Teste de Desempenho / Carga na Listagem e Filtros | Consistente (aguardando validação) |
+| ENT-001, BRS-001 | RNF-005 | RN-005 | UC-008 | UI-008 (RI-020) | Teste de Resiliência, Fila de Retentativa e Logs de Falha de E-mail | Consistente (aguardando validação) |
+| ENT-001, BRS-001 | RNF-006 | — | Todos (UC-001 a UC-012) | RI-001, RI-002 | Revisão de Arquitetura e Code Review com Mantenedores do Aquário UFPB | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-008 | RNF-007 | — | UC-001, UC-004, UC-006, UC-009 | UI-003 (RI-013), UI-004 (RI-015) | Teste de Segurança de URL (HTTPS) e Validação do Aviso de Saída | Consistente (aguardando validação) |
 
 ## Rastreabilidade por Caso de Uso (`UC` → `RF`, `RNF`, `RN`)
 - **UC-001 (Cadastrar e acompanhar proposta de evento):** `RF-004`, `RF-015` | `RNF-001`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-001`, `RN-002`, `RN-007`, `RN-008`
