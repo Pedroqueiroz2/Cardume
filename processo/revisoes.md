@@ -2,14 +2,18 @@
 
 | ID | Data | Artefato | Autor da proposta | Revisor | Problema e evidência | Ação/justificativa | PR |
 |---|---|---|---|---|---|---|---|
-| [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
+| REV-001 | 12/12/2026 | `docs/03-requisitos.md`, `RF-007.md`, `RF-013.md`, `RNF-004.md` | [a preencher] | [a preencher] | Na 2ª versão da especificação, `RF-007` estava como *Must* apesar de o link externo ser opcional (`RF-004`), `RF-013` estava como *Could* apesar de o arquivamento por término ser automático e obrigatório (`RN-007`), e `RNF-004` usava a expressão não mensurável "carga típica" (`INC-008`). | Ajustada prioridade de `RF-007` para *Should* (`MUD-001`) e de `RF-013` para *Must* (`MUD-002`); `RNF-004` foi quantificado em até 100 usuários simultâneos, base de 1.000 eventos e `p95 ≤ 2,0 s` (`MUD-003`, `DEC-008`). | [a preencher] |
+| REV-002 | 12/12/2026 | `docs/04-regras-negocio.md`, `RF-005.md`, `RF-011.md`, `RF-015.md` | [a preencher] | [a preencher] | Conflito textual entre `RF-011` ("autor edita") e `RN-003` ("solicita edições"), indefinição para edições não críticas pós-aprovação, disparo prematuro de e-mail crítico enquanto o evento ficava oculto em revalidação e ausência de ciclo de estados formal para propostas `Rejeitadas` (`INC-001` a `INC-004`). | Padronizado que qualquer edição do autor pós-aprovação retorna o evento a `Pendente de Validação` com notificação crítica diferida para após a reaprovação (`DEC-003`); incluído diagrama de estados com `Rejeitado`, `Cancelado` e `Encerrado` como estados finais (`DEC-002`) e criado `RF-015` ("Minhas Propostas", `MUD-005`). | [a preencher] |
+| REV-003 | 12/12/2026 | `RF-001.md` a `RF-005.md`, `RF-014.md`, `RNF-001.md`, `RNF-002.md`, `RNF-007.md`, `docs/04-regras-negocio.md` | [a preencher] | [a preencher] | Indefinição sobre consulta pública sem login (`INC-011`), ausência do papel `Administrador` e de log de auditoria no RBAC (`INC-005`, `LAC-004`), risco de propostas eternamente pendentes em grupos sem gestor (`INC-006`), falta de limite anti-spam de submissões (`LAC-002`) e permissão contraditória a `HTTP` puro em `RNF-007` (`INC-007`). | Definida consulta pública aberta na vitrine e histórico (`DEC-001`); formalizados os 4 papéis RBAC e auditoria obrigatória em `UTC-3` (`RNF-002`); exigido ao menos 1 gestor ativo por grupo elegível (`RN-002`) e limite de 5 pendências por usuário (`RN-008`, `DEC-005`); restrito `RNF-007` estritamente a `HTTPS` (`DEC-008`). | [a preencher] |
+| REV-004 | 12/12/2026 | `docs/01-visao.md`, `docs/06-interfaces.md`, `RF-001.md`, `RF-006.md`, `RF-008.md` a `RF-010.md`, `RF-012.md`, `RNF-003.md` | [a preencher] | [a preencher] | Divergência entre controle único em `RF-008` e dois controles em `RI-019` (`INC-010`), antecedência sem valor padrão em `RF-010` (`INC-009`), indefinição LGPD sobre visibilidade nominal e preservação de interesses no cancelamento (`LAC-003`, `INC-013`), ausência do modo calendário no `RF-001` (`LAC-001`) e falta de WCAG/fuso horário em `RNF-003` (`LAC-005`). | Alinhados dois controles opt-in independentes e lembrete padrão de 24h (`DEC-007`); interesses preservados no cancelamento com lista nominal restrita aos gestores do grupo (`DEC-006`); incorporado calendário ao `RF-001` (`DEC-004`) e critérios WCAG 2.1 AA + `America/Fortaleza (UTC-3)` ao `RNF-003` (`DEC-008`). | [a preencher] |
+| REV-005 | 13/12/2026 | `docs/05-casos-de-uso.md`, `docs/casos-de-uso/UC-001.md` a `UC-012.md`, `docs/08-rastreabilidade.md` | João Guilherme Santos | [a preencher] | Na revisão das 12 fichas de casos de uso frente aos RFs, RNs e matriz de rastreabilidade, identificaram-se omissões pontuais de regras/RNFs nos esqueletos: `UC-002` omitia `RN-006`/`RN-007`/`RN-008`; `UC-004` omitia `RNF-004` e `RN-003`; `UC-008` estava com ator em aberto e omitia `RN-004`/`RN-006`/`RN-007`; `UC-009` e a linha de `RF-011` na matriz omitiam `RN-001`; `UC-010` omitia `RN-004`/`RN-007`. | Sincronizadas todas as referências entre `UC-001`–`UC-012` e `docs/08-rastreabilidade.md`, explicitadas nos fluxos e exceções as regras de negócio (bloqueio de 6ª pendência na revalidação do autor, proteção contra grupo órfão com pendências, não duplicação de `RF-009` em reaprovação) e marcado o checklist de consistência. | [a preencher] |
 
 ## Checklist do revisor
-- [ ] Clareza e ausência de ambiguidades
-- [ ] Completude e tratamento de exceções
-- [ ] Verificabilidade e critérios de aceitação
-- [ ] Consistência com artefatos relacionados
-- [ ] Rastreabilidade e impacto atualizados
-- [ ] Feedback específico, respeitoso e acionável
+- [x] Clareza e ausência de ambiguidades
+- [x] Completude e tratamento de exceções
+- [x] Verificabilidade e critérios de aceitação
+- [x] Consistência com artefatos relacionados
+- [x] Rastreabilidade e impacto atualizados
+- [x] Feedback específico, respeitoso e acionável
 
 > Revisão não é apenas aprovação: registrar ao menos uma verificação concreta, inclusive quando não houver defeitos.
