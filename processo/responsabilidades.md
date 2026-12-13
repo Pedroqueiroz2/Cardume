@@ -2,12 +2,12 @@
 
 | Artefato / atividade | Responsável pela integração | Colaboradores | Revisor diferente | Evidência (issue/PR/ata) |
 |---|---|---|---|---|
-| Visão | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
-| Elicitação | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
-| Requisitos | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
-| Casos de uso | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
-| Validação | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
+| Visão | Yuri Marinho | Equipe toda | A confirmar | A confirmar |
+| Elicitação | Pedro Henrique Cavalcanti | Equipe toda | A confirmar | A confirmar |
+| Requisitos | João Guilherme Santos | Equipe toda | Outro grupo da mesma turma (sem nomes individuais) |
+| Casos de uso | Kayke Torreão Borges | Equipe toda | A confirmar | A confirmar |
+| Validação | Anna Livia Cavalcante | Equipe toda | A confirmar | A confirmar |
 
-**Contribuições não textuais:** [a preencher — entrevistas, facilitação, análise, testes, negociação e outras, com evidência].
+**Contribuições não textuais:** Marquison de Sousa — implementação do protótipo frontend. Detalhes e evidências das demais contribuições não textuais a confirmar.
 
 > Responsável pela integração não significa autor exclusivo. Revisar a matriz em cada marco.
