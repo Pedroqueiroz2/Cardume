@@ -11,21 +11,7 @@
 | RN-007 | **Ciclo de Vida, Estados Finais e Arquivamento Automático de Eventos:** Considerando o fuso horário oficial `America/Fortaleza` (`UTC-3`), eventos `Aprovados` cuja data e horário de término (`RF-003`) tenham expirado transitam automaticamente para o status `Encerrado`, sendo movidos da vitrine ativa para a seção de "Eventos Encerrados" (`RF-013`) com demonstração de interesse desabilitada. Os status `Rejeitado`, `Cancelado` e `Encerrado` são estados finais (`DEC-002`, `DEC-008`). | ENT-001, BRS-001, DEC-002, DEC-008 | RF-001, RF-002, RF-003, RF-005, RF-006, RF-012, RF-013, RF-015 | Nenhuma (uma proposta `Rejeitada` não pode ser reenviada; o usuário deve cadastrar nova proposta caso deseje submeter novamente). |
 | RN-008 | **Limite de Propostas Pendentes por Usuário (Prevenção de Abuso):** Cada usuário autenticado pode manter no máximo **5 (cinco) propostas de eventos simultaneamente** com status `Pendente de Validação`. Novas submissões só são permitidas quando o número de pendências do usuário for inferior a 5 (`DEC-005`). | DEC-005 | RF-004, RF-011, RF-015 | Gestores que editam eventos aprovados do seu próprio grupo não entram em fila de validação (`RN-006`), não consumindo esse limite. |
 
-## Diagrama de estados do evento (`RN-001`, `RN-003`, `RN-006`, `RN-007`)
+## Ciclo de vida dos eventos (Máquina de estados)
 
-```mermaid
-stateDiagram-v2
-    [*] --> PendenteValidacao : Autor submete proposta (RF-004)
-    PendenteValidacao --> Aprovado : Gestor aprova (RF-005)
-    PendenteValidacao --> Rejeitado : Gestor rejeita com justificativa (RF-005)
-    PendenteValidacao --> Cancelado : Autor ou Gestor cancela (RF-012)
-    Aprovado --> Aprovado : Gestor edita diretamente (RF-011 / RN-006)
-    Aprovado --> PendenteValidacao : Autor edita evento (RF-011 / RN-006)
-    Aprovado --> Cancelado : Gestor cancela (RF-012 / RN-003)
-    Aprovado --> Encerrado : Data/hora de término expira em UTC-3 (RN-007)
-    Rejeitado --> [*]
-    Cancelado --> [*]
-    Encerrado --> [*]
-```
+![Diagrama de máquina de estados](diagramas/diagrama_maquina_estados.png)
 
-> Regras de negócio descrevem políticas/restrições do domínio; requisitos funcionais descrevem o comportamento do sistema para aplicá-las.

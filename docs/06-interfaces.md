@@ -36,4 +36,8 @@
   - `RI-024` foi ajustado para refletir que qualquer edição do autor pós-aprovação exige revalidação (`DEC-003`).
 - **Referência de protótipos:** [repositório frontend Cardume](https://github.com/Marquison/frontend-cardume.git), indicado pela equipe. O estado de validação das telas permanece pendente até que a validação seja registrada.
 
+## Protótipo de baixa fidelidade
+
+![Protótipo de baixa fidelidade](diagramas/prototipo_baixa_fidelidade.png)
+
 > Não adicionar dados reais identificáveis em capturas de tela ou links públicos.

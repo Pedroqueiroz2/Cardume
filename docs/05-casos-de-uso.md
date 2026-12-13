@@ -5,6 +5,8 @@
 
 > Os bonecos representam pessoas e sistemas externos; as linhas sólidas indicam sua interação com a fronteira do Cardume. A participação específica está listada em cada elipse, evitando uma linha para cada ator/caso. As setas tracejadas mostram somente relações `<<include>>` e `<<extend>>`.
 
+![Diagrama UML de casos de uso](diagramas/diagrama_UML.jpeg)
+
 ## Catálogo
 | ID | Objetivo do ator | Atores | RF relacionados | Especificação |
 |---|---|---|---|---|
