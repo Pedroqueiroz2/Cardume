@@ -2,12 +2,12 @@
 
 | Artefato / atividade | Responsável pela integração | Colaboradores | Revisor diferente | Evidência (issue/PR/ata) |
 |---|---|---|---|---|
-| Visão | [nome] | [nomes] | [nome] | [link] |
-| Elicitação | [nome] | [nomes] | [nome] | [link] |
-| Requisitos | [nome] | [nomes] | [nome] | [link] |
-| Casos de uso | [nome] | [nomes] | [nome] | [link] |
-| Validação | [nome] | [nomes] | [nome] | [link] |
+| Visão | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
+| Elicitação | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
+| Requisitos | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
+| Casos de uso | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
+| Validação | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
 
-**Contribuições não textuais:** [entrevistas, facilitação, análise, testes, negociação e outras, com evidência].
+**Contribuições não textuais:** [a preencher — entrevistas, facilitação, análise, testes, negociação e outras, com evidência].
 
 > Responsável pela integração não significa autor exclusivo. Revisar a matriz em cada marco.

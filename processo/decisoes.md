@@ -2,13 +2,13 @@
 
 Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Recomenda-se 3–5 por marco.
 
-## DEC-001 — [Título]
-- **Data:** [data]
-- **Problema / necessidade:** [contexto]
-- **Alternativas consideradas:** [A, B, ...]
-- **Critérios e argumentos:** [valor, risco, viabilidade, evidência]
-- **Decisão e justificativa:** [o que foi escolhido e por quê]
-- **Participantes e contribuições:** [quem apresentou quais argumentos]
-- **Divergências / pendências:** [se houver]
-- **Impacto:** [RF, RNF, RN, UC, UI, VAL]
-- **Issue / PR:** [link]
+## DEC-001 — [a preencher]
+- **Data:** [a preencher]
+- **Problema / necessidade:** [a preencher]
+- **Alternativas consideradas:** [a preencher]
+- **Critérios e argumentos:** [a preencher]
+- **Decisão e justificativa:** [a preencher]
+- **Participantes e contribuições:** [a preencher]
+- **Divergências / pendências:** [a preencher]
+- **Impacto:** [a preencher]
+- **Issue / PR:** [a preencher]

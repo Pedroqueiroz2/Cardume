@@ -2,7 +2,7 @@
 
 | ID | Data | Artefato | Autor da proposta | Revisor | Problema e evidência | Ação/justificativa | PR |
 |---|---|---|---|---|---|---|---|
-| REV-001 | [data] | RF-001 | [nome] | [nome diferente] | [descrição] | [corrigido/aceito com justificativa] | [link] |
+| [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] | [a preencher] |
 
 ## Checklist do revisor
 - [ ] Clareza e ausência de ambiguidades
