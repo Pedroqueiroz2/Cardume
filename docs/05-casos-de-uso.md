@@ -1,7 +1,9 @@
 # 5. Modelagem e casos de uso
 
 ## Diagrama
-[a preencher — inserir imagem em `docs/evidencias/` ou diagrama Mermaid de casos de uso; conferir atores, fronteira do sistema e relacionamentos.]
+![Diagrama de casos de uso do Cardume em estilo Excalidraw](evidencias/diagrama-casos-de-uso.svg)
+
+> Os bonecos representam pessoas e sistemas externos; as linhas sólidas indicam sua interação com a fronteira do Cardume. A participação específica está listada em cada elipse, evitando uma linha para cada ator/caso. As setas tracejadas mostram somente relações `<<include>>` e `<<extend>>`.
 
 ## Catálogo
 | ID | Objetivo do ator | Atores | RF relacionados | Especificação |
