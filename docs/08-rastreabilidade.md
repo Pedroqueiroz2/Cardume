@@ -9,14 +9,14 @@
 | ENT-001, BRS-001, DEC-001, DEC-006 | RF-003 | RN-001, RN-004, RN-007 | UC-004 | UI-003 (RI-011) | Prototipagem e Análise de Protocolo (Think Aloud) | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-005 | RF-004 | RN-001, RN-002, RN-008 | UC-001 | UI-004 (RI-014, RI-015) | Workshop de Requisitos, Prototipagem e Teste de Validação de Formulário/Limite | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-002 | RF-005 | RN-001, RN-003, RN-007 | UC-002, UC-008 | UI-006 (RI-017, RI-018) | Workshop de Requisitos, Sessão JAD e Simulação com Gestores no Protótipo | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-006 | RF-006 | RN-004, RN-007 | UC-005 | UI-003 (RI-012), UI-006 (RI-017) |Questionário com Discentes, Prototipagem e Teste de Privacidade/Contagem | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-006 | RF-006 | RN-004, RN-007 | UC-005 | UI-003 (RI-012), UI-006 (RI-017) | Questionário com Discentes, Prototipagem e Teste de Privacidade/Contagem | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-001, DEC-008 | RF-007 | — | UC-006 | UI-003 (RI-013) | Prototipagem e Teste de Redirecionamento Externo | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-007 | RF-008 | RN-005 | UC-007 | UI-007 (RI-019) | Questionário com Discentes, Prototipagem e Revisão de Conformidade LGPD | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-007 | RF-009 | RN-005, RN-006 | UC-008 | UI-008 (RI-020) | Teste de Integração de E-mail e Validação de Fluxo Opt-In | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-007 | RF-010 | RN-005, RN-007 | UC-008 | UI-008 (RI-020) | Teste de Disparo Agendado (24h) e Validação de Conteúdo de E-mail | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-003 | RF-011 | RN-003, RN-006, RN-008 | UC-009, UC-008 | UI-012 (RI-024) | Workshop de Requisitos, Sessão JAD e Teste de Fluxo de Revalidação | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-003 | RF-011 | RN-001, RN-003, RN-006, RN-008 | UC-009, UC-008 | UI-012 (RI-024) | Workshop de Requisitos, Sessão JAD e Teste de Fluxo de Revalidação | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-006 | RF-012 | RN-003, RN-004, RN-007 | UC-010, UC-008 | UI-013 (RI-025) | Sessão JAD, Prototipagem e Teste de Cancelamento/Notificação | Consistente (aguardando validação) |
-| ENT-001, BRS-001, DEC-001 | RF-013 | RN-007 | UC-011 | UI-010 (RI-022) |Prototipagem e Teste de Transição Automática de Status (Encerrado) | Consistente (aguardando validação) |
+| ENT-001, BRS-001, DEC-001 | RF-013 | RN-007 | UC-011 | UI-010 (RI-022) | Prototipagem e Teste de Transição Automática de Status (Encerrado) | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-005 | RF-014 | RN-002 | UC-012 | UI-011 (RI-023) | Sessão JAD com Mantenedores/Coordenação e Teste Administrativo de Vínculos | Consistente (aguardando validação) |
 | BRS-001, RI-016, DEC-002, DEC-007 | RF-015 | RN-001, RN-007, RN-008 | UC-001 | UI-005 (RI-016) | Prototipagem e Análise de Protocolo (Think Aloud) | Consistente (aguardando validação) |
 | ENT-001, BRS-001, DEC-001 | RNF-001 | — | UC-001 a UC-007, UC-009 a UC-012 | RI-004 | Revisão Técnica com Mantenedores do Aquário e Teste de Sessão Institucional | Consistente (aguardando validação) |
@@ -29,23 +29,23 @@
 
 ## Rastreabilidade por Caso de Uso (`UC` → `RF`, `RNF`, `RN`)
 - **UC-001 (Cadastrar e acompanhar proposta de evento):** `RF-004`, `RF-015` | `RNF-001`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-001`, `RN-002`, `RN-007`, `RN-008`
-- **UC-002 (Validar proposta de evento):** `RF-005` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-001`, `RN-003`, `RN-007`
+- **UC-002 (Validar proposta de evento):** `RF-005` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-001`, `RN-003`, `RN-006`, `RN-007`, `RN-008`
 - **UC-003 (Consultar e filtrar eventos):** `RF-001`, `RF-002` | `RNF-001`, `RNF-003`, `RNF-004`, `RNF-006` | `RN-001`, `RN-007`
-- **UC-004 (Visualizar detalhes do evento):** `RF-003` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-001`, `RN-004`, `RN-007`
-- **UC-005 (Demonstrar interesse):** `RF-006` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-004`, `RN-007`
+- **UC-004 (Visualizar detalhes do evento):** `RF-003` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-004`, `RNF-006`, `RNF-007` | `RN-001`, `RN-003`, `RN-004`, `RN-007`
+- **UC-005 (Demonstrar interesse):** `RF-006` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-004`, `RN-005`, `RN-007`
 - **UC-006 (Acessar inscrição externa):** `RF-007` | `RNF-001`, `RNF-006`, `RNF-007` | Nenhuma regra específica
 - **UC-007 (Gerenciar preferências de notificação):** `RF-008` | `RNF-001`, `RNF-003`, `RNF-006` | `RN-005`
-- **UC-008 (Enviar notificações):** `RF-009`, `RF-010` (participa também de `RF-005`, `RF-011`, `RF-012`) | `RNF-005`, `RNF-006` | `RN-005`, `RN-006`
-- **UC-009 (Editar evento):** `RF-011` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-003`, `RN-006`, `RN-007`, `RN-008`
-- **UC-010 (Cancelar evento):** `RF-012` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-003`, `RN-004`, `RN-007`
-- **UC-011 (Consultar eventos encerrados):** `RF-002`, `RF-013` | `RNF-001`, `RNF-003`, `RNF-004`, `RNF-006` | `RN-007`
+- **UC-008 (Enviar notificações):** `RF-009`, `RF-010` (participa também de `RF-005`, `RF-011`, `RF-012`) | `RNF-005`, `RNF-006` | `RN-004`, `RN-005`, `RN-006`, `RN-007`
+- **UC-009 (Editar evento):** `RF-011` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006`, `RNF-007` | `RN-001`, `RN-003`, `RN-005`, `RN-006`, `RN-007`, `RN-008`
+- **UC-010 (Cancelar evento):** `RF-012` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-003`, `RN-004`, `RN-005`, `RN-007`, `RN-008`
+- **UC-011 (Consultar eventos encerrados):** `RF-002`, `RF-013` | `RNF-001`, `RNF-003`, `RNF-004`, `RNF-006` | `RN-004`, `RN-007`
 - **UC-012 (Gerenciar grupos e gestores):** `RF-014` | `RNF-001`, `RNF-002`, `RNF-003`, `RNF-006` | `RN-002`
 
 ## Inspeção de consistência
 - [x] Todo requisito tem origem ou justificativa documentada
 - [x] Todo RF importante está coberto por caso de uso ou justificativa
 - [x] Protótipos/interfaces (`RI-001` a `RI-025`) não introduzem funções sem requisito ou decisão
-- [ ] Regras de negócio aparecem nos fluxos relevantes (pendente detalhar fluxos em `docs/casos-de-uso/`)
+- [x] Regras de negócio aparecem nos fluxos relevantes (`UC-001` a `UC-012` detalhados em `docs/casos-de-uso/`)
 - [x] Alterações aprovadas (`DEC-001` a `DEC-008`) foram propagadas aos artefatos afetados
 - [x] Relações foram conferidas; não apenas copiadas automaticamente
 
