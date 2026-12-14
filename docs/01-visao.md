@@ -54,7 +54,7 @@ O módulo **Cardume** (Central de Eventos do CI no Aquário UFPB) surge dentro d
 
 ### Diagrama de contexto
 
-![Diagrama de contexto](diagramas/diagrama_contexto.jpeg)
+![Diagrama de contexto](diagramas/diagrama_contexto.svg)
 
 **Detalhamento das fronteiras:**
 1. **Visitante / Aluno do CI ↔ Central de Eventos:** Visitantes consultam publicamente a vitrine (lista, calendário e encerrados) e links externos de inscrição; alunos autenticados submetem propostas, acompanham "Minhas Propostas", marcam interesse e configuram preferências de alerta.
