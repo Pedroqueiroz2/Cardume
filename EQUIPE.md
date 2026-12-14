@@ -4,14 +4,14 @@
 **Turma / semestre:** Especificação de Requisitos — 2026.2
 **Repositório:** [Cardume — documentação](https://github.com/Pedroqueiroz2/Cardume) · [Frontend Cardume](https://github.com/Marquison/frontend-cardume.git)
 
-| Integrante | Identificador GitHub | Responsabilidades iniciais | Outras contribuições |
-|---|---|---|---|
-| Yuri Marinho | @YuriCMarinho | Visão do produto e revisão | Colaboração com a equipe nos demais artefatos |
-| Anna Livia Cavalcante | @lili1810 | Validação | Colaboração com a equipe nos demais artefatos |
-| João Guilherme Santos | @sntosguilherme | Requisitos e regras de negócio | Colaboração com a equipe nos demais artefatos |
-| Marquison de Sousa | @Marquison | Implementação do protótipo | Colaboração com a equipe nos demais artefatos |
-| Pedro Henrique Cavalcanti | @Pedroqueiroz2 | Elicitação | Colaboração com a equipe nos demais artefatos |
-| Kayke Torreão Borges | @KaykeTBorges | Casos de uso | Colaboração com a equipe nos demais artefatos |
+| Integrante                | Identificador GitHub | Responsabilidades iniciais     | Outras contribuições                          |
+| ------------------------- | -------------------- | ------------------------------ | --------------------------------------------- |
+| Yuri Marinho              | @YuriCMarinho        | Visão do produto e revisão     | Colaboração com a equipe nos demais artefatos |
+| Anna Livia Cavalcante     | @lili1810            | Validação                      | Colaboração com a equipe nos demais artefatos |
+| João Guilherme Santos     | @sntosguilherme      | Requisitos e regras de negócio | Colaboração com a equipe nos demais artefatos |
+| Marquison de Sousa        | @Marquison           | Implementação do protótipo     | Colaboração com a equipe nos demais artefatos |
+| Pedro Henrique Cavalcanti | @Pedroqueiroz2       | Elicitação                     | Colaboração com a equipe nos demais artefatos |
+| Kayke Torreão Borges      | @KaykeTBorges        | Casos de uso                   | Colaboração com a equipe nos demais artefatos |
 
 ## Acordos (caso faça sentido para o time, preencher também essas informações)
 - Canal principal de comunicação: WhatsApp
