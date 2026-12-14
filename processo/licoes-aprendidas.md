@@ -18,7 +18,7 @@
 ## Melhorias verificáveis
 | Ação | Responsável | Prazo | Como verificar |
 |---|---|---|---|
-| Executar validação de tarefas (`VAL-004`) com 3 a 5 usuários do perfil-alvo no `frontend-cardume` e registrar resultados reais, limitações e consentimento. | Anna Livia Cavalcante e equipe | Antes da entrega final | `docs/07-validacao.md` atualizado com métricas reais das tarefas `T1`–`T5` e evidências anonimizadas; evidências propagadas aos RFs e estados de UI correspondentes. |
+| Executar validação de tarefas (`VAL-004`) com 3 a 5 usuários do perfil-alvo no `frontend-cardume` e registrar resultados reais, limitações e consentimento. | Anna Livia Cavalcante e equipe | Antes da entrega final | `docs/07-validacao.md` atualizado com métricas reais das tarefas `T1`–`T5` e evidências anonimizadas; evidências propagadas aos RFs e estados de UI correspondentes. **Concluído em 14/12/2026** (5 participantes, `REV-007`). |
 | Abrir issues rastreáveis no GitHub para futuras mudanças/inconsistências desde a identificação, evitando consolidá-las apenas em commits diretos. | João Guilherme Santos e equipe | Próximo marco | Cada nova decisão/mudança em `processo/` e `docs/08-rastreabilidade.md` vinculada a uma issue/PR aberta no GitHub. |
 | Garantir contribuições individuais de todos os integrantes no repositório oficial, publicar as tags dos marcos e confirmar o acesso da professora. | Yuri Marinho, Marquison de Sousa e Pedro Henrique Cavalcanti | Antes da entrega final | Histórico `git shortlog` com commits/PRs de todos os 6 integrantes, tags (`marco-1`, `marco-2`, `marco-final`) publicadas e confirmação de acesso da docente ao repositório privado. |
 

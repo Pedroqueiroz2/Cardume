@@ -89,3 +89,14 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Divergências / pendências:** Nenhuma.
 - **Impacto:** `RNF-002`, `RNF-003`, `RNF-004`, `RNF-007`, `RF-004`, `RF-005`, `RF-011` a `RF-014`, `RN-007`.
 - **Issue / PR:** Commit `1588d68` (`REV-001`, `REV-003`, `REV-004`, sem issue separada).
+
+## DEC-009 — Sugestões do teste de tarefas `VAL-004` fora do escopo do MVP
+- **Data:** 14/12/2026
+- **Problema / necessidade:** No `VAL-004`, participantes pediram funções que o SRS não prevê: pedido de ingresso em grupos com aceite de um líder (P2, P4), chat e comunicados privados por evento (P2), central de notificações dentro do sistema (P5) e imagens de capa nos eventos (P1).
+- **Alternativas consideradas:** (A) Incluir as funções no MVP como novos RFs; (B) Registrá-las como candidatas a requisitos pós-MVP e manter o escopo atual; (C) Descartá-las.
+- **Critérios e argumentos:** O pedido de ingresso e o chat mudam o modelo de grupos, que hoje só tem gestores (`RN-002`, `RF-014`), e trazem moderação de conteúdo e novos dados pessoais (LGPD). A central no sistema duplicaria o canal de e-mail já especificado (`RF-009`, `RF-010`). Nenhuma das sugestões impediu a conclusão das tarefas (5/5).
+- **Decisão e justificativa:** Adotada a alternativa **(B)**. As quatro sugestões ficam registradas para a próxima versão do SRS; no MVP, o sino continua abrindo as preferências de e-mail (`RF-008`).
+- **Participantes e contribuições:** Marquison de Sousa (condução do teste e consolidação das sugestões), equipe Cardume (revisão).
+- **Divergências / pendências:** Avaliar na implementação se o ícone de sino deve ser trocado, já que o P5 esperava uma lista de avisos.
+- **Impacto:** `docs/07-validacao.md`, `processo/mudancas.md`, `docs/evidencias/VAL-004-sessoes.md`.
+- **Issue / PR:** `REV-007`.
