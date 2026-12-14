@@ -13,5 +13,5 @@
 
 ## Ciclo de vida dos eventos (Máquina de estados)
 
-![Diagrama de máquina de estados](diagramas/diagrama_maquina_estados.png)
+![Diagrama de máquina de estados](diagramas/diagrama_maquina_estados.svg)
 
