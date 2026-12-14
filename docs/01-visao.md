@@ -54,22 +54,7 @@ O módulo **Cardume** (Central de Eventos do CI no Aquário UFPB) surge dentro d
 
 ### Diagrama de contexto
 
-```mermaid
-flowchart TB
-    Email["Provedor de E-mail Acadêmico (UFPB / Sigaa)"]
-    Visitante["Visitante (Sem Login)"]
-    Aluno["Aluno do CI Autenticado (Consumidor / Proponente)"]
-    Central["Central de Eventos - Cardume (Aquário UFPB)"]
-    Grupo["Organização / Grupo (Gestores / Representantes)"]
-    Externa["Plataforma Externa de Inscrição (HTTPS - ex.: Google Forms)"]
-
-    Visitante <-->|"Consulta lista/calendário, filtra e vê detalhes/encerrados"| Central
-    Central -->|"Envio de notificações de eventos e lembretes"| Email
-    Email <-->|"Autenticação institucional e validação de conta"| Central
-    Aluno <-->|"Submete proposta; Consulta 'Minhas Propostas'; Marca 'Tenho interesse'; Configura alertas"| Central
-    Central <-->|"Modera pendências; Edita/cancela eventos; Consulta interessados do grupo"| Grupo
-    Central -->|"Aviso e redirecionamento HTTPS para formulário"| Externa
-```
+![Diagrama de contexto](diagramas/diagrama_contexto.svg)
 
 **Detalhamento das fronteiras:**
 1. **Visitante / Aluno do CI ↔ Central de Eventos:** Visitantes consultam publicamente a vitrine (lista, calendário e encerrados) e links externos de inscrição; alunos autenticados submetem propostas, acompanham "Minhas Propostas", marcam interesse e configuram preferências de alerta.

@@ -1,9 +1,9 @@
 # 5. Modelagem e casos de uso
 
 ## Diagrama
-![Diagrama de casos de uso do Cardume em estilo Excalidraw](evidencias/diagrama-casos-de-uso.svg)
+![Diagrama UML de casos de uso do Cardume](diagramas/diagrama-UML-Casos-de-Uso.svg)
 
-> Os bonecos representam pessoas e sistemas externos; as linhas sólidas indicam sua interação com a fronteira do Cardume. A participação específica está listada em cada elipse, evitando uma linha para cada ator/caso. As setas tracejadas mostram somente relações `<<include>>` e `<<extend>>`.
+> Diagrama UML padrão cobrindo todos os 12 casos de uso (`UC-001` a `UC-012`), com generalização entre `Visitante`, `Usuário autenticado` e `Gestor de grupo` e relações `<<include>>` e `<<extend>>`.
 
 ## Catálogo
 | ID | Objetivo do ator | Atores | RF relacionados | Especificação |
