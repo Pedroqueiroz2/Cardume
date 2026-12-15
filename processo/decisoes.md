@@ -100,3 +100,14 @@ Registrar decisões relevantes, inclusive as tomadas em reunião presencial. Rec
 - **Divergências / pendências:** Avaliar na implementação se o ícone de sino deve ser trocado, já que o P5 esperava uma lista de avisos.
 - **Impacto:** `docs/07-validacao.md`, `processo/mudancas.md`, `docs/evidencias/VAL-004-sessoes.md`.
 - **Issue / PR:** `REV-007`.
+
+## DEC-010 — Unificação de nomenclaturas administrativas no RBAC
+- **Data:** 14/12/2026
+- **Problema / necessidade:** Os artefatos usavam “Coordenador autorizado” e “Coordenador de grupo” como alternativa ao papel `Administrador`, sugerindo um quinto papel ou permissão implícita não definida no RBAC.
+- **Alternativas consideradas:** (A) Criar um quinto papel `Coordenador`; (B) manter coordenação como título funcional sem alterar o RBAC, exigindo explicitamente o papel `Administrador` para ações administrativas.
+- **Critérios e argumentos:** A implementação já estabelece quatro papéis verificáveis. Criar outra nomenclatura ampliaria a matriz de autorização sem necessidade e poderia conceder privilégios por cargo em vez de papel institucional.
+- **Decisão e justificativa:** Adotada a alternativa **(B)**. A expressão “coordenador de grupo” pode identificar uma função organizacional em textos de contexto, mas não integra a matriz RBAC. Somente contas com o papel `Administrador` podem criar grupos e vincular ou desvincular gestores.
+- **Participantes e contribuições:** Equipe Cardume, com revisão da incoerência identificada na análise de consistência.
+- **Divergências / pendências:** Nenhuma.
+- **Impacto:** `RF-014`, `RNF-002`, `UC-012`, `docs/01-visao.md`, `docs/05-casos-de-uso.md`, `docs/08-rastreabilidade.md`.
+- **Issue / PR:** Sem issue separada; deve ser registrado em PR da correção documental.
