@@ -19,7 +19,7 @@
 | UC-009 | Editar evento                                            | Autor da proposta; Gestor/representante de grupo                     | RF-011                                                      | [UC-009.md](casos-de-uso/UC-009.md) |
 | UC-010 | Cancelar evento                                          | Gestor/representante de grupo; Autor da proposta (enquanto pendente) | RF-012                                                      | [UC-010.md](casos-de-uso/UC-010.md) |
 | UC-011 | Consultar eventos encerrados                             | Visitante; Usuário autenticado                                       | RF-002, RF-013                                              | [UC-011.md](casos-de-uso/UC-011.md) |
-| UC-012 | Gerenciar grupos e gestores                              | Administrador do Aquário UFPB / Coordenador de grupo                 | RF-014                                                      | [UC-012.md](casos-de-uso/UC-012.md) |
+| UC-012 | Gerenciar grupos e gestores                              | Administrador do Aquário UFPB (coordenadores atuam somente se tiverem esse papel RBAC) | RF-014                                                      | [UC-012.md](casos-de-uso/UC-012.md) |
 
 ## Cobertura
 - **Cobertura completa dos requisitos do MVP:** Todos os **12 casos de uso (`UC-001` a `UC-012`)** foram especificados integralmente em `docs/casos-de-uso/` com pré-condições, gatilho, fluxo principal, fluxos alternativos, exceções, pós-condições de sucesso/falha e rastreabilidade explícita para os 15 requisitos funcionais (`RF-001` a `RF-015`), os 7 requisitos não funcionais (`RNF-001` a `RNF-007`), as 8 regras de negócio (`RN-001` a `RN-008`) e as 13 telas/fluxos de interface (`UI-001` a `UI-013`).

@@ -39,4 +39,4 @@
 ## Limitações
 - A conclusão foi registrada por participante (o roteiro inteiro), e não tarefa a tarefa; não houve cronometragem.
 - Os 5 participantes têm perfil de discente; nenhum é gestor real de grupo (a T4 foi feita em papel simulado).
-- O protótipo não tem backend: autenticação institucional, e-mails e persistência não foram exercitados.
+- Estes limites descrevem o alcance da validação de interface desta etapa. O projeto entrega especificação e protótipo; backend, autenticação institucional, e-mails e persistência não fazem parte da entrega atual.

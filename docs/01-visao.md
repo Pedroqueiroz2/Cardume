@@ -2,6 +2,8 @@
 
 ## 1.1 Problema e motivação
 
+Este documento especifica o produto e o comportamento esperado do módulo Cardume. A implementação de backend e dos serviços técnicos externos não integra a entrega atual da disciplina.
+
 ### Contexto e situação atual
 No Centro de Informática (CI) da Universidade Federal da Paraíba (UFPB), a plataforma **Aquário UFPB** (https://www.aquarioufpb.com/) reúne diversas funcionalidades úteis para a comunidade acadêmica e é amplamente utilizada pelos estudantes, mas possui uma lacuna funcional: a centralização de eventos.
 
@@ -72,7 +74,7 @@ O módulo **Cardume** (Central de Eventos do CI no Aquário UFPB) surge dentro d
 - **Visitante (Não Autenticado):** Qualquer pessoa que acesse o módulo Cardume sem sessão iniciada no Aquário UFPB. Pode consultar a listagem e o calendário de eventos aprovados (`RF-001`), buscar e filtrar eventos (`RF-002`), visualizar detalhes e contagem de interessados (`RF-003`), acessar links externos de inscrição (`RF-007`) e consultar o histórico de eventos encerrados (`RF-013`).
 - **Aluno do CI / Usuário Autenticado (Consumidor e Proponente):** Discentes e membros da comunidade acadêmica autenticados via e-mail institucional da UFPB integrado ao Aquário UFPB. Além das permissões de visitante, podem marcar/desmarcar interesse em eventos ativos (`RF-006`), configurar separadamente preferências de e-mail para novos eventos e lembretes (`RF-008`), submeter propostas de eventos até o limite de 5 pendentes simultâneas (`RF-004`, `RN-008`), acompanhar suas submissões em "Minhas Propostas" (`RF-015`), editar eventos dos quais são autores mediante revalidação (`RF-011`) e cancelar propostas próprias enquanto pendentes (`RF-012`).
 - **Gestor / Representante de Grupo (Organizador):** Usuários autenticados vinculados formalmente a um grupo, projeto, laboratório, liga acadêmica, CA ou organização cadastrada. Podem aprovar ou rejeitar (com justificativa obrigatória) propostas pendentes associadas à sua entidade (`RF-005`), editar qualquer dado de eventos do seu grupo diretamente sem revalidação (`RF-011`), cancelar eventos do grupo (`RF-012`) e visualizar a lista de usuários interessados nos eventos da sua entidade (`RF-006`).
-- **Administrador da Plataforma Aquário UFPB / Coordenador de Grupo:** Perfil administrativo responsável por cadastrar grupos e organizações do CI na plataforma e vincular ou desvincular usuários autenticados como gestores/representantes responsáveis por cada entidade (`RF-014`).
+- **Administrador da Plataforma Aquário UFPB:** Perfil administrativo responsável por cadastrar grupos e organizações do CI na plataforma e vincular ou desvincular usuários autenticados como gestores/representantes responsáveis por cada entidade (`RF-014`). A expressão “coordenador de grupo” pode identificar uma função organizacional, mas não cria um papel RBAC próprio; o usuário só exerce a administração quando sua conta possuir explicitamente o papel `Administrador`.
 
 ## 1.6 Glossário
 | Termo                                         | Definição                                                                                                                                                                          |
@@ -83,6 +85,7 @@ O módulo **Cardume** (Central de Eventos do CI no Aquário UFPB) surge dentro d
 | Vitrine Oficial                               | Página principal pública do Cardume (em modo lista e calendário) que exibe exclusivamente os eventos com status `Aprovado` e ainda não encerrados.                                 |
 | Grupo / Organização Responsável               | Entidade oficial do CI cadastrada no Aquário UFPB (laboratório, liga acadêmica, projeto de extensão, centro acadêmico, empresa júnior ou grupo de pesquisa) associada a um evento. |
 | Gestor de Grupo                               | Usuário autenticado formalmente vinculado a um grupo/organização, com permissão de RBAC para moderar, editar diretamente e cancelar eventos daquela entidade.                      |
+| Coordenador de Grupo                          | Denominação funcional usada fora da matriz RBAC. Não concede permissões administrativas; somente uma conta também atribuída ao papel `Administrador` pode gerenciar grupos e vínculos. |
 | Alteração Crítica                             | Mudança nos campos de data, horário de início, horário de término, local ou link externo de inscrição de um evento, que dispara notificação por e-mail aos interessados.           |
 | Demonstração de Interesse ("Tenho interesse") | Marcação voluntária de intenção de participação feita por um usuário autenticado em um evento aprovado e não encerrado (distinta da inscrição formal em formulário externo).       |
 | Opt-In (LGPD)                                 | Política de consentimento explícito segundo a qual o envio de notificações de novos eventos e lembretes inicia desativado por padrão, exigindo ativação voluntária pelo titular.   |

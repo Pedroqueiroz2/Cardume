@@ -16,7 +16,7 @@
 ## Acordos (caso faça sentido para o time, preencher também essas informações)
 - Canal principal de comunicação: WhatsApp
 - Frequência de alinhamento: Semanal
-- Prazo usual para responder a pedidos de revisão: Não definido; revisões são solicitadas a cada mudança ou decisão
+- Prazo usual para responder a pedidos de revisão: na reunião semanal de alinhamento da equipe
 - Como comunicar impedimentos: Avisar durante as discussões da equipe assim que identificados
 - Como resolver divergências: Reuniões e decisões em conjunto
 

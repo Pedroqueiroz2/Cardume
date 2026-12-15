@@ -18,7 +18,7 @@ Preencher as fichas individuais em `docs/requisitos/` copiando `RF-MODELO.md` ou
 | RF-011 | Edição de Eventos                                | Must                | Proposto | ENT-001, BRS-001, DEC-003          | [RF-011.md](requisitos/RF-011.md) |
 | RF-012 | Cancelamento de Eventos                          | Must                | Proposto | ENT-001, BRS-001, DEC-006          | [RF-012.md](requisitos/RF-012.md) |
 | RF-013 | Visualização de Eventos Encerrados               | Must                | Proposto | ENT-001, BRS-001, DEC-001          | [RF-013.md](requisitos/RF-013.md) |
-| RF-014 | Gestão de Vínculo de Gestores de Grupos          | Must                | Proposto | ENT-001, BRS-001, DEC-005          | [RF-014.md](requisitos/RF-014.md) |
+| RF-014 | Gestão de Vínculo de Gestores de Grupos          | Must                | Proposto | ENT-001, BRS-001, DEC-005, DEC-010  | [RF-014.md](requisitos/RF-014.md) |
 | RF-015 | Acompanhamento de Minhas Propostas               | Must                | Proposto | BRS-001, RI-016, DEC-002, DEC-007  | [RF-015.md](requisitos/RF-015.md) |
 
 ## Não funcionais
